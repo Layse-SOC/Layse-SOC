@@ -7,7 +7,7 @@
 ![Tecnóloga em ADS](https://img.shields.io/badge/ADS-UNINASSAU-6f42c1?style=for-the-badge&logo=graduationcap&logoColor=white)
 ![Fortaleza/CE](https://img.shields.io/badge/Fortaleza%2FCE-Brasil-009c3b?style=for-the-badge)
 
-Sou a **Layse Sabrina Almeida Sampaio**, tecnóloga em **Análise e Desenvolvimento de Sistemas (ADS)** e apaixonada por cibersegurança. Estou em **formação para SOC N1**, estudando e praticando em laboratórios — ainda sem experiência profissional em SOC e sem certificações concluídas, construindo a base com honestidade e constância. 🌱
+Sou a **Layse Sampaio**, tecnóloga em **Análise e Desenvolvimento de Sistemas (ADS)** e apaixonada por cibersegurança. Estou em **formação para SOC N1**, estudando e praticando em laboratórios — ainda sem experiência profissional em SOC e sem certificações concluídas, construindo a base com honestidade e constância. 🌱
 
 > ⚠️ Tudo o que compartilho aqui é **material de estudo e laboratório**, sem dados reais de empresas ou pessoas.
 
