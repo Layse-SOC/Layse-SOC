@@ -85,7 +85,7 @@ Registro e escalação com os **5 Ws** (Who, What, When, Where, Why): 5 alertas,
 
 <div align="center">
 
-<img src="stats-next-phases.png" alt="Most Used Skills, Layse's Stats e Next Phases — próximas fases do jogo" width="100%">
+<img src="stats-next-phases.png?v=final" alt="Most Used Skills, Layse's Stats e Next Phases — próximas fases do jogo" width="100%">
 
 </div>
 
