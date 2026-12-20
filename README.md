@@ -1,52 +1,110 @@
-# Olá, eu sou a Layse 👋
+<div align="center">
 
-## 🛡️ SOC N1 em formação | Caçadora de alertas 🔍
+<img src="banner-arcade.png" alt="LAYSE SAMPAIO — SOC N1 em formação · Blue Team · Fortaleza/CE" width="100%">
 
-![SOC N1 em formação](https://img.shields.io/badge/SOC_N1-em_forma%C3%A7%C3%A3o-0a66c2?style=for-the-badge&logo=shield&logoColor=white)
-![TryHackMe SOC Level 1 em andamento](https://img.shields.io/badge/TryHackMe-SOC_Level_1_em_andamento-212c42?style=for-the-badge&logo=tryhackme&logoColor=white)
-![Tecnóloga em ADS](https://img.shields.io/badge/ADS-UNINASSAU-6f42c1?style=for-the-badge&logo=graduationcap&logoColor=white)
-![Fortaleza/CE](https://img.shields.io/badge/Fortaleza%2FCE-Brasil-009c3b?style=for-the-badge)
+**Fortaleza/CE · Brasil** 🇧🇷 · buscando a primeira oportunidade como **Analista SOC N1 / suporte júnior** — Fortaleza, Maracanaú ou remoto para todo o Brasil.
 
-Sou a **Layse Sampaio**, tecnóloga em **Análise e Desenvolvimento de Sistemas (ADS)** e apaixonada por cibersegurança. Estou em formação para atuar como **Analista SOC N1**, estudando e praticando em laboratórios — ainda sem experiência profissional em SOC e sem certificações.
+</div>
 
-> ⚠️ Tudo neste perfil é material de estudo e laboratório. Não contém dados reais de empresas, clientes ou sistemas em produção.
+---
 
-## 🎯 Objetivo
+## 🏆 PROVA PRIMEIRO — o que já está feito e dá para verificar
 
-Conquistar minha primeira oportunidade em **SOC N1**, com foco em triagem de alertas, investigação inicial e documentação clara.
+- 🏅 **Credencial IBM SkillsBuild — *Cybersecurity Fundamentals***
+  Plano de 4 cursos concluído em 20/12/2026 · [verificar na Credly](https://www.credly.com/badges/8408ec17-2292-4f2d-9d30-c00e65abc4eb/public_url)
+- 🧪 **Lab 01 — SOC L1 Alert Triage** ✅
+  3 alertas triados com evidência: 1 verdadeiro positivo escalado ao L2, 2 falsos positivos fechados · [relatório](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/01-soc-l1-alert-triage.md)
+- 📋 **Lab 02 — SOC L1 Alert Reporting** ✅
+  5 alertas registrados com os 5 Ws: 4 verdadeiros positivos escalados, 1 falso positivo justificado · [relatório](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/02-soc-l1-alert-reporting.md)
 
-## 📚 Estudando
+> **Regra do jogo, sem trapaça:** tudo aqui é o que eu já fiz e consigo mostrar. Sem experiência SOC profissional ainda, sem Security+/SAL1 ainda — são chefões das próximas fases, não itens do inventário.
 
-- 🚨 Triagem de alertas e fundamentos de SOC
-- 📊 Logs e monitoramento
-- 🌐 Redes e TCP/IP
-- 🪟 Windows e 🐧 Linux
-- 🎣 Análise de phishing
-- 🛡️ SIEM, EDR e MITRE ATT&CK (fundamentos e labs)
+---
 
-## 🎓 Formação
+## 🎮 PLAYER CARD
 
-- ✅ Tecnóloga em ADS — **UNINASSAU** (concluída)
-- 🔄 Pós-graduação em Cibersegurança — **Faculdade Focus** (em andamento)
-- 🔄 [TryHackMe SOC Level 1](https://tryhackme.com/p/llayseck) (em andamento) — 19 salas concluídas com 100%
-- 🔄 Cisco Networking Academy — Introdução à Cibersegurança: Módulo 1 concluído com 100% (curso em andamento, não é certificação)
-- 📝 IBSEC — Analista SOC Essencial (em preparação)
+| | |
+|---|---|
+| 🧑‍💻 **Player 1** | Layse Sampaio |
+| 🐺 **Player 2** | Lobinho — mascote de capuz branco, companion das fases |
+| 🛡️ **Classe** | Blue Team — SOC Analyst Level 1 (em formação) |
+| 🎓 **Formação** | Tecnólogo em ADS (2023) · Pós-graduanda em Cibersegurança — Faculdade Focus (em andamento) |
+| 📍 **Base** | Fortaleza/CE, Brasil |
+| 🎯 **Missão atual** | Primeira oportunidade SOC N1 / suporte júnior |
+| 🗣️ **Idiomas** | Português (nativo) · Inglês básico, em construção diária |
 
-## 🧪 Labs publicados
+> 🐺 **Lobinho:** *"Auuu! Eu guio as fases e ajudo a registrar. Quem joga, responde e assina os relatórios é a Layse."*
 
-Relatórios de estudo no repositório [**soc-labs**](https://github.com/Layse-SOC/soc-labs), cada um em versão completa, compacta em português e compacta em inglês:
+---
 
-- **Lab 01 — SOC L1 Alert Triage** (15/12/2026) — [Completo](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/01-soc-l1-alert-triage.md) · [Compacto PT](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/01-soc-l1-alert-triage-compacto.md) · [Compact EN](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/01-soc-l1-alert-triage-compact-en.md)
-- **Lab 02 — SOC L1 Alert Reporting** (18/12/2026) — [Completo](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/02-soc-l1-alert-reporting.md) · [Compacto PT](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/02-soc-l1-alert-reporting-compacto.md) · [Compact EN](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/02-soc-l1-alert-reporting-compact-en.md)
+## ⭐ XP BAR — progresso honesto
 
-## 📍 Onde estou
+```text
+SOC L1  [█████░░░░░] em formação
+LABS    [████░░░░░░] 2 publicadas
+CERT    [███░░░░░░░] IBM ✔ · IBSEC…
+INGLÊS  [█░░░░░░░░░] básico · diário
+```
 
-Fortaleza/CE 🇧🇷 — aberta a oportunidades presenciais, híbridas e remotas no Brasil.
+- 🧪 **TryHackMe SOC Level 1** — trilha em andamento, **19 salas concluídas a 100%** (18/12/2026)
+- 🏅 **IBM SkillsBuild — Cybersecurity Fundamentals** — credencial emitida e verificável na Credly
+- 📘 **Cisco Introdução à Cibersegurança** — Módulo 1 concluído (curso em andamento, não é certificação)
+- 🎯 **IBSEC Analista SOC Essencial** — em preparação
 
-## 🔗 Contato e links
+---
 
-- 💼 LinkedIn: https://www.linkedin.com/in/layse-sampaio-soc
-- 🧪 TryHackMe: https://tryhackme.com/p/llayseck
-- 📂 Labs: https://github.com/Layse-SOC/soc-labs
+## 🗺️ MISSÕES CONCLUÍDAS — fases do portfólio
 
-✨ Em formação, em movimento e de olho nos alertas.
+### 🕹️ FASE 01 — SOC L1 Alert Triage ✅ `CLEAR!`
+Triagem de fila SIEM: priorizar por severidade, validar contexto e decidir o veredito com evidência. O alerta *Critical* era falso positivo; o *High* era malware disfarçado de vídeo — verdadeiro positivo escalado ao L2.
+**Lição da fase:** *severidade indica potencial; contexto decide o veredito.*
+> 🐺 **Lobinho:** *"O Critical era só videoconferência. Faro bom é conferir o contexto antes de uivar."*
+📄 [Relatório completo](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/01-soc-l1-alert-triage.md) · [Compacto PT](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/01-soc-l1-alert-triage-compacto.md) · [Compact EN](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/01-soc-l1-alert-triage-compact-en.md)
+
+### 🕹️ FASE 02 — SOC L1 Alert Reporting ✅ `CLEAR!`
+Registro e escalação com os **5 Ws** (Who, What, When, Where, Why): 5 alertas, 4 verdadeiros positivos escalados com evidências, 1 falso positivo fechado com justificativa.
+**Lição da fase:** *registrar de um jeito que outra pessoa consiga agir sem refazer o meu trabalho.*
+> 🐺 **Lobinho:** *"5 Ws em todos os casos. Quem recebe a escalação não fica farejando no escuro."*
+📄 [Relatório completo](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/02-soc-l1-alert-reporting.md) · [Compacto PT](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/02-soc-l1-alert-reporting-compacto.md) · [Compact EN](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/02-soc-l1-alert-reporting-compact-en.md)
+
+👉 Todas as fases vivem no repositório **[soc-labs](https://github.com/Layse-SOC/soc-labs)**.
+
+---
+
+## 🎒 INVENTÁRIO — skills em uso
+
+- 🖥️ **Triagem de alertas em SIEM** — usado nos Labs 01 e 02
+- 🔎 **Análise de contexto** (host, usuário, rede, destino) — usado nos Labs 01 e 02
+- ⚖️ **Veredito verdadeiro/falso positivo com evidência** — usado nos Labs 01 e 02
+- 📋 **Registro estruturado** — 5 Ws, linha do tempo, IOCs — usado no Lab 02
+- ⬆️ **Escalação ao L2** com pergunta aberta — usado nos Labs 01 e 02
+- 🧬 **MITRE ATT&CK** — mapeamento de técnicas nos relatórios (T1204.002 · T1036.007 · T1566.001 · T1190 · …)
+- 🛡️ **Fundamentos** — defesa em profundidade, menor privilégio, resposta a incidentes, IoCs (IBM SkillsBuild ✔)
+- 🐧 **Linux** · 🌐 **Redes** · 💻 **Windows** — em estudo contínuo
+
+> Sem inventar ferramenta: o que está aqui foi usado nos Labs 01/02 ou estudado no plano IBM. SIEM/EDR corporativos específicos entram no inventário quando houver uso real.
+
+---
+
+## 👾 PRÓXIMA FASE — chefões no mapa
+
+- 🎯 **IBSEC Analista SOC Essencial** — certificação em preparação
+- 🎣 **SOC Simulator (phishing)** — próxima sala prática no TryHackMe
+- 📘 **Cisco Introdução à Cibersegurança** — Módulo 2 em diante
+- 🗣️ **Inglês técnico** — grind diário, 5 itens por dia
+- 💼 **Primeira missão real** — SOC N1 / suporte júnior em Fortaleza, Maracanaú ou remoto Brasil
+
+---
+
+## 📬 INSERT COIN — contato
+
+- 💼 **LinkedIn:** [linkedin.com/in/layse-sampaio-soc](https://www.linkedin.com/in/layse-sampaio-soc)
+- 🏅 **Credencial IBM:** [verificar na Credly](https://www.credly.com/badges/8408ec17-2292-4f2d-9d30-c00e65abc4eb/public_url)
+- 🧪 **Labs:** [github.com/Layse-SOC/soc-labs](https://github.com/Layse-SOC/soc-labs)
+
+<div align="center">
+
+### `GAME ON` 🕹️ constância, uma fase verificável de cada vez.
+#### 🐺 *"Auuu!" — Lobinho, companion oficial da Player 1*
+
+</div>
