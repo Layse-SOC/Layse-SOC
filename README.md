@@ -103,8 +103,8 @@ Registro e escalação com os **5 Ws** (Who, What, When, Where, Why): 5 alertas,
 | 🕹️ FASE 01 | SOC L1 Alert Triage | ✅ CLEAR |
 | 🕹️ FASE 02 | SOC L1 Alert Reporting | ✅ CLEAR |
 | ▶️ FASE 03 | SOC Simulator — phishing | próxima |
-| 🔒 FASE 04 | IBSEC Analista SOC Essencial | em preparação |
-| 🔒 FASE 05 | Cisco Introdução — Módulo 2+ | em curso |
+| ⏳ FASE 04 | IBSEC Analista SOC Essencial | ⏳ em preparação |
+| ⏳ FASE 05 | Cisco Introdução — Módulo 2+ | ⏳ em curso |
 | 🎯 FASE 06 | Primeira missão real — SOC N1 / suporte júnior | objetivo |
 | 👾 FASE 07 | Security+ · SAL1 · inglês intermediário | chefões |
 
