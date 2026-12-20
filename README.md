@@ -89,6 +89,15 @@ Registro e escalação com os **5 Ws** (Who, What, When, Where, Why): 5 alertas,
 
 </div>
 
+<p align="center">
+  <img src="https://cdn.simpleicons.org/linux/FCC624" height="42" alt="Linux">
+  <img src="https://cdn.simpleicons.org/kalilinux/557C94" height="42" alt="Kali Linux">
+  <img src="https://cdn.simpleicons.org/wireshark/1679A7" height="42" alt="Wireshark">
+  <img src="https://cdn.simpleicons.org/cisco/1BA0D7" height="42" alt="Cisco">
+  <img src="https://cdn.simpleicons.org/tryhackme/212C42" height="42" alt="TryHackMe">
+  <img src="https://cdn.simpleicons.org/github/ffffff" height="42" alt="GitHub">
+</p>
+
 | Fase | Missão | Status |
 |---|---|---|
 | 🕹️ FASE 01 | SOC L1 Alert Triage | ✅ CLEAR |
