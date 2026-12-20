@@ -2,6 +2,14 @@
 
 <img src="banner-arcade.png" alt="LAYSE SAMPAIO — SOC N1 em formação · Blue Team · Fortaleza/CE" width="100%">
 
+![PLAYER LEVEL: SOC N1 em formação](https://img.shields.io/badge/PLAYER_LEVEL-SOC_N1_em_forma%C3%A7%C3%A3o-00e5ff?style=for-the-badge)
+
+![XP: 2 labs clear](https://img.shields.io/badge/XP-2_labs_clear-39ff14?style=for-the-badge)
+
+![CREDENCIAL: IBM Cybersecurity Fundamentals](https://img.shields.io/badge/CREDENCIAL-IBM_Cybersecurity_Fundamentals-ff0033?style=for-the-badge)
+
+![EVOLUÇÃO: TryHackMe 19 salas 100%](https://img.shields.io/badge/EVOLU%C3%87%C3%83O-TryHackMe_19_salas_100%25-00e5ff?style=for-the-badge)
+
 **Fortaleza/CE · Brasil** 🇧🇷 · buscando a primeira oportunidade como **Analista SOC N1 / suporte júnior** — Fortaleza, Maracanaú ou remoto para todo o Brasil.
 
 </div>
