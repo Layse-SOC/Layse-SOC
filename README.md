@@ -79,6 +79,28 @@ Registro e escalação com os **5 Ws** (Who, What, When, Where, Why): 5 alertas,
 
 ---
 
+---
+
+## 📊 STATS & NEXT PHASES
+
+<div align="center">
+
+<img src="stats-next-phases.png" alt="Most Used Skills, Layse's Stats e Next Phases — próximas fases do jogo" width="100%">
+
+</div>
+
+| Fase | Missão | Status |
+|---|---|---|
+| 🕹️ FASE 01 | SOC L1 Alert Triage | ✅ CLEAR |
+| 🕹️ FASE 02 | SOC L1 Alert Reporting | ✅ CLEAR |
+| ▶️ FASE 03 | SOC Simulator — phishing | próxima |
+| 🔒 FASE 04 | IBSEC Analista SOC Essencial | em preparação |
+| 🔒 FASE 05 | Cisco Introdução — Módulo 2+ | em curso |
+| 🎯 FASE 06 | Primeira missão real — SOC N1 / suporte júnior | objetivo |
+| 👾 FASE 07 | Security+ · SAL1 · inglês intermediário | chefões |
+
+---
+
 ## 🎒 INVENTÁRIO — skills em uso
 
 - 🖥️ **Triagem de alertas em SIEM** — usado nos Labs 01 e 02
