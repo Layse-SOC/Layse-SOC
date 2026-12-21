@@ -6,9 +6,11 @@
 
 ![XP: 2 labs clear](https://img.shields.io/badge/XP-2_labs_clear-39ff14?style=for-the-badge)
 
-![CREDENCIAL: IBM Cybersecurity Fundamentals](https://img.shields.io/badge/CREDENCIAL-IBM_Cybersecurity_Fundamentals-ff0033?style=for-the-badge)
+![CREDENCIAIS: IBM + Cisco Cybersecurity](https://img.shields.io/badge/CREDENCIAIS-IBM_%2B_Cisco_Cybersecurity-ff0033?style=for-the-badge)
 
 ![EVOLUÇÃO: TryHackMe 19 salas 100%](https://img.shields.io/badge/EVOLU%C3%87%C3%83O-TryHackMe_19_salas_100%25-00e5ff?style=for-the-badge)
+
+<img src="https://cdn.simpleicons.org/cisco/049fd9" alt="Cisco" height="40"> <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM" height="40">
 
 **Fortaleza/CE · Brasil** 🇧🇷 · buscando a primeira oportunidade como **Analista SOC N1 / suporte júnior** — Fortaleza, Maracanaú ou remoto para todo o Brasil.
 
@@ -20,6 +22,9 @@
 
 - 🏅 **Credencial IBM SkillsBuild — *Cybersecurity Fundamentals***
   Plano de 4 cursos concluído em 20/12/2026 · [verificar na Credly](https://www.credly.com/badges/8408ec17-2292-4f2d-9d30-c00e65abc4eb/public_url)
+- 📘 **Cisco Networking Academy — *Introdução à Cibersegurança***
+  Curso de 6h concluído em 21/12/2026, exame final 100% · [verificar na Credly](https://www.credly.com/badges/652876f3-8fde-48a0-9331-b44867b567ef/public_url)
+- 🕹️ **Lobinho SOC Arcade** — jogo de luta jogável no navegador contra Phishing, Malware, DDoS, Brute Force e Ransomware, com dica de defesa ao fim de cada luta · [jogar grátis](https://layse-soc.github.io/lobinho-soc-arcade/) · [código](https://github.com/Layse-SOC/lobinho-soc-arcade)
 - 🧪 **Lab 01 — SOC L1 Alert Triage** ✅
   3 alertas triados com evidência: 1 verdadeiro positivo escalado ao L2, 2 falsos positivos fechados · [relatório](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/01-soc-l1-alert-triage.md)
 - 📋 **Lab 02 — SOC L1 Alert Reporting** ✅
@@ -50,13 +55,13 @@
 ```text
 SOC L1  [█████░░░░░] em formação
 LABS    [████░░░░░░] 2 publicadas
-CERT    [███░░░░░░░] IBM ✔ · IBSEC…
+CERT    [█████░░░░░] IBM ✔ · Cisco ✔ · IBSEC…
 INGLÊS  [█░░░░░░░░░] básico · diário
 ```
 
 - 🧪 **TryHackMe SOC Level 1** — trilha em andamento, **19 salas concluídas a 100%** (18/12/2026)
 - 🏅 **IBM SkillsBuild — Cybersecurity Fundamentals** — credencial emitida e verificável na Credly
-- 📘 **Cisco Introdução à Cibersegurança** — Módulo 1 concluído (curso em andamento, não é certificação)
+- 📘 **Cisco Introdução à Cibersegurança** — curso concluído em 21/12/2026, exame final 100%, certificado e badge verificáveis na Credly
 - 🎯 **IBSEC Analista SOC Essencial** — em preparação
 
 ---
@@ -104,7 +109,7 @@ Registro e escalação com os **5 Ws** (Who, What, When, Where, Why): 5 alertas,
 | 🕹️ FASE 02 | SOC L1 Alert Reporting | ✅ CLEAR |
 | ▶️ FASE 03 | SOC Simulator — phishing | próxima |
 | ⏳ FASE 04 | IBSEC Analista SOC Essencial | ⏳ em preparação |
-| ⏳ FASE 05 | Cisco Introdução — Módulo 2+ | ⏳ em curso |
+| 📘 FASE 05 | Cisco Introdução à Cibersegurança | ✅ CLEAR |
 | 🎯 FASE 06 | Primeira missão real — SOC N1 / suporte júnior | objetivo |
 | 👾 FASE 07 | Security+ · SAL1 · inglês intermediário | chefões |
 
@@ -129,7 +134,6 @@ Registro e escalação com os **5 Ws** (Who, What, When, Where, Why): 5 alertas,
 
 - 🎯 **IBSEC Analista SOC Essencial** — certificação em preparação
 - 🎣 **SOC Simulator (phishing)** — próxima sala prática no TryHackMe
-- 📘 **Cisco Introdução à Cibersegurança** — Módulo 2 em diante
 - 🗣️ **Inglês técnico** — grind diário, 5 itens por dia
 - 💼 **Primeira missão real** — SOC N1 / suporte júnior em Fortaleza, Maracanaú ou remoto Brasil
 
@@ -138,7 +142,8 @@ Registro e escalação com os **5 Ws** (Who, What, When, Where, Why): 5 alertas,
 ## 📬 INSERT COIN — contato
 
 - 💼 **LinkedIn:** [linkedin.com/in/layse-sampaio-soc](https://www.linkedin.com/in/layse-sampaio-soc)
-- 🏅 **Credencial IBM:** [verificar na Credly](https://www.credly.com/badges/8408ec17-2292-4f2d-9d30-c00e65abc4eb/public_url)
+- 🏅 **Credenciais:** [IBM na Credly](https://www.credly.com/badges/8408ec17-2292-4f2d-9d30-c00e65abc4eb/public_url) · [Cisco na Credly](https://www.credly.com/badges/652876f3-8fde-48a0-9331-b44867b567ef/public_url)
+- 🕹️ **Jogo:** [Lobinho SOC Arcade](https://layse-soc.github.io/lobinho-soc-arcade/)
 - 🧪 **Labs:** [github.com/Layse-SOC/soc-labs](https://github.com/Layse-SOC/soc-labs)
 
 <div align="center">
