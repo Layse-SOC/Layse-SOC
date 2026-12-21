@@ -1,8 +1,4 @@
 <div align="center">
-  <img src="banner-arcade.png" alt="Layse Sampaio — SOC N1 em formação · Blue Team" width="100%">
-</div>
-
-<div align="center">
 
 # Layse Sampaio
 ### Analista SOC N1 em formação · Blue Team
