@@ -21,7 +21,7 @@ Atualmente trabalho como **Advisor L1 na Concentrix**, onde desenvolvo escuta at
 > **Transparência:** ainda não tenho experiência profissional em SOC, nem certificações como Security+ ou SAL1. Tudo o que está aqui é estudo, prática em laboratório e o que já concluí — nada além disso.
 
 - 🔭 **Foco atual:** triagem e documentação de alertas, fundamentos de rede e análise de logs
-- 🌱 **Estudando:** TryHackMe — trilha SOC Analyst Level 1 (em andamento, 19 salas com 100% de conclusão); preparação para a certificação IBSEC Analista de Segurança
+- 🌱 **Estudando:** TryHackMe — trilha SOC Analyst Level 1 (em andamento, 19 salas com 100% de conclusão); certificada IBSEC — Analista SOC na Era da IA (Essencial, aprovada em dez/2026)
 - 🎯 **Objetivo:** primeira oportunidade como Analista SOC N1 ou suporte júnior
 - 📫 **Contato:** [LinkedIn](https://www.linkedin.com/in/layse-sampaio-soc)
 
@@ -35,6 +35,7 @@ Atualmente trabalho como **Advisor L1 na Concentrix**, onde desenvolvo escuta at
 | Pós-graduação em Cibersegurança | Faculdade Focus | Em andamento | — |
 | Cybersecurity Fundamentals | IBM | Concluído em dez/2026 | [Credly](https://www.credly.com/badges/8408ec17-2292-4f2d-9d30-c00e65abc4eb/public_url) |
 | Introdução à Cibersegurança | Cisco Networking Academy | Concluído em dez/2026 | [Credly](https://www.credly.com/badges/652876f3-8fde-48a0-9331-b44867b567ef/public_url) |
+| Analista SOC na Era da IA — Essencial | IBSEC | Aprovada em dez/2026 | — |
 
 ---
 
