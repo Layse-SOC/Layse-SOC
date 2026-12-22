@@ -35,7 +35,7 @@ Atualmente trabalho como **Advisor L1 na Concentrix**, onde desenvolvo escuta at
 | Pós-graduação em Cibersegurança | Faculdade Focus | Em andamento | — |
 | Cybersecurity Fundamentals | IBM | Concluído em dez/2026 | [Credly](https://www.credly.com/badges/8408ec17-2292-4f2d-9d30-c00e65abc4eb/public_url) |
 | Introdução à Cibersegurança | Cisco Networking Academy | Concluído em dez/2026 | [Credly](https://www.credly.com/badges/652876f3-8fde-48a0-9331-b44867b567ef/public_url) |
-| Analista SOC na Era da IA — Essencial | IBSEC | Aprovada em dez/2026 | — |
+| Analista SOC na Era da IA — Essencial | IBSEC | Aprovada em dez/2026 | Código IC-SOC-383 |
 
 ---
 
