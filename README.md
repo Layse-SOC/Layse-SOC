@@ -42,7 +42,7 @@ Atualmente trabalho como **Advisor L1 na Concentrix**, onde desenvolvo escuta at
 
 Meu treino contínuo e a prática documentada no repositório **[soc-labs](https://github.com/Layse-SOC/soc-labs)**, com relatórios escritos como eu faria em um turno real de SOC:
 
-- 🛡️ **[Laboratório SOC Pessoal — abrir o laboratório](https://layse-soc.github.io/laboratorio-soc/)** ([repositório](https://github.com/Layse-SOC/laboratorio-soc)) — projeto pessoal de prática em SOC N1: fila simulada com 30 casos de triagem, modo realista com relatório escrito do zero e plantão cronometrado. É treino de estudo, não experiência profissional em SOC. Também tem console simulado de estudo inspirado em Wazuh, SOAR e FortiGate, com assistente local de triagem — simulação no navegador, sem integração real com essas ferramentas.
+- 🛡️ **[Laboratório SOC Pessoal — abrir o laboratório](https://layse-soc.github.io/laboratorio-soc/)** ([repositório](https://github.com/Layse-SOC/laboratorio-soc)) — projeto pessoal de prática em SOC N1: fila simulada com 50 casos de triagem, modo realista com relatório escrito do zero e plantão cronometrado. É treino de estudo, não experiência profissional em SOC. Também tem console simulado de estudo inspirado em Wazuh, SOAR e FortiGate, com assistente local de triagem — simulação no navegador, sem integração real com essas ferramentas.
 - 📋 **[SOC Lab 01 — Triagem de alertas N1](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/01-soc-l1-alert-triage.md)** — classificação de severidade, falsos positivos e escalonamento
 - 📝 **[SOC Lab 02 — Relatório de alerta N1](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/02-soc-l1-alert-reporting.md)** — documentação clara e acionável para o próximo nível
 
