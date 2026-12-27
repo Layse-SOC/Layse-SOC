@@ -51,6 +51,10 @@ Meu treino contínuo e a prática documentada no repositório **[soc-labs](https
 
 ---
 
+- 📝 **[Lab 03 — Laboratório SOC Pessoal (INC-1041 e INC-1043, 100%)](https://github.com/Layse-SOC/soc-labs/blob/main/relatorios/03-laboratorio-soc-pessoal.md)** — plantão em laboratório simulado de estudo, com INC-1041 e INC-1043 concluídos com nota 100% e evidências no relatório. É prática de estudo, não experiência profissional em SOC.
+
+---
+
 ## Ferramentas e estudos em andamento
 
 - **TryHackMe** — trilha SOC Analyst Level 1 em andamento
