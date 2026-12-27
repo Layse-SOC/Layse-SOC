@@ -2,9 +2,9 @@
 
 # Olá, eu sou a Layse Sampaio 🛡️
 
-### Analista SOC N1 em formação · Blue Team
+### Analista SOC N1 em formação · Analista de Segurança da Informação Júnior · Blue Team
 
-**Fortaleza/CE, Brasil** · Buscando a primeira oportunidade em SOC N1 ou suporte júnior — Fortaleza, Maracanaú ou remoto para todo o Brasil
+**Fortaleza/CE, Brasil** · Buscando a primeira oportunidade em SOC N1, Segurança da Informação Júnior ou suporte júnior — Fortaleza, Maracanaú ou remoto para todo o Brasil
 
 <img src="https://cdn.simpleicons.org/cisco/049fd9" alt="Cisco" height="36"> <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM" height="36"> <img src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux" height="36"> <img src="https://cdn.simpleicons.org/wireshark/1679A7" alt="Wireshark" height="36"> <img src="https://cdn.simpleicons.org/tryhackme/212C42" alt="TryHackMe" height="36"> <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" height="36">
 
@@ -18,11 +18,11 @@ Sou tecnóloga em **Análise e Desenvolvimento de Sistemas pela UNINASSAU (2023)
 
 Atualmente trabalho como **Advisor L1 na Concentrix**, onde desenvolvo escuta ativa, registro organizado de atendimentos e comunicação clara sob pressão — habilidades que levo comigo para a rotina de um SOC.
 
-> **Transparência:** ainda não tenho experiência profissional em SOC, nem certificações como Security+ ou SAL1. Tudo o que está aqui é estudo, prática em laboratório e o que já concluí — nada além disso.
+> **Transparência:** ainda não tenho experiência profissional em SOC, nem certificações como Security+, SAL1 ou SAL2. Inglês básico. Tudo o que está aqui é estudo, prática em laboratório e o que já concluí — nada além disso.
 
 - 🔭 **Foco atual:** triagem e documentação de alertas, fundamentos de rede e análise de logs
-- 🌱 **Estudando:** TryHackMe — trilha SOC Analyst Level 1 (em andamento, 19 salas com 100% de conclusão); certificada IBSEC — Analista SOC na Era da IA (Essencial, aprovada em dez/2026)
-- 🎯 **Objetivo:** primeira oportunidade como Analista SOC N1 ou suporte júnior
+- 🌱 **Estudando:** TryHackMe — trilha SOC Analyst Level 1 (em andamento, 19 salas com 100% de conclusão); certificada IBSEC — Analista SOC na Era da IA (Essencial, Aprovada em 22/12/2026); **Microsoft Applied Skills: Administrar Active Directory Domain Services** (27/12/2026)
+- 🎯 **Objetivo:** primeira oportunidade como Analista SOC N1, Analista de Segurança da Informação Júnior ou suporte júnior
 - 📫 **Contato:** [LinkedIn](https://www.linkedin.com/in/layse-sampaio-soc)
 
 ---
@@ -32,10 +32,12 @@ Atualmente trabalho como **Advisor L1 na Concentrix**, onde desenvolvo escuta at
 | Credencial | Instituição | Situação | Verificação |
 |---|---|---|---|
 | Análise e Desenvolvimento de Sistemas | UNINASSAU | Concluído em 2023 | — |
-| Pós-graduação em Cibersegurança | Faculdade Focus | Em andamento | — |
+| Pós-graduação em Cibersegurança | Faculdade Focus | Em andamento desde out/2026 | — |
 | Cybersecurity Fundamentals | IBM | Concluído em dez/2026 | [Credly](https://www.credly.com/badges/8408ec17-2292-4f2d-9d30-c00e65abc4eb/public_url) |
 | Introdução à Cibersegurança | Cisco Networking Academy | Concluído em dez/2026 | [Credly](https://www.credly.com/badges/652876f3-8fde-48a0-9331-b44867b567ef/public_url) |
-| Analista SOC na Era da IA — Essencial | IBSEC | Aprovada em dez/2026 | Código IC-SOC-383 |
+| Analista SOC na Era da IA — Essencial | IBSEC | Aprovada em 22/12/2026 | Código `IC-SOC-383` · válida até 22/12/2029 |
+| Microsoft Applied Skills: Administrar Active Directory Domain Services | Microsoft | Obtida em 27/12/2026 | ID `1C5AF4EB6DA1F1AC` |
+| Fundamentos | IBSEC | Concluído | — |
 
 ---
 
