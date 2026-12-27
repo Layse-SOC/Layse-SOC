@@ -35,9 +35,9 @@ Atualmente trabalho como **Advisor L1 na Concentrix**, onde desenvolvo escuta at
 | Pós-graduação em Cibersegurança | Faculdade Focus | Em andamento desde out/2026 | — |
 | Cybersecurity Fundamentals | IBM | Concluído em dez/2026 | [Credly](https://www.credly.com/badges/8408ec17-2292-4f2d-9d30-c00e65abc4eb/public_url) |
 | Introdução à Cibersegurança | Cisco Networking Academy | Concluído em dez/2026 | [Credly](https://www.credly.com/badges/652876f3-8fde-48a0-9331-b44867b567ef/public_url) |
-| Analista SOC na Era da IA — Essencial | IBSEC | Aprovada em 22/12/2026 | Código `IC-SOC-383` · válida até 22/12/2029 |
+| Analista SOC na Era da IA — Essencial | IBSEC | Aprovada em 22/12/2026 | Código `IC-SOC-383` · válida até 22/12/2029 · [Verificar](https://certs.ibsec.com.br/?cert_hash=33d295aa7ebb1964) |
 | Microsoft Applied Skills: Administrar Active Directory Domain Services | Microsoft | Obtida em 27/12/2026 | ID `1C5AF4EB6DA1F1AC` |
-| Fundamentos | IBSEC | Concluído | — |
+| Analista SOC na Era da IA — Fundamentos | IBSEC | Concluída em 24/12/2026 | Código `IC-SOC-373` · válida até 24/12/2029 · [Verificar](https://certs.ibsec.com.br/?cert_hash=6d8aef86c22b492a) |
 
 ---
 
