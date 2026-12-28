@@ -61,8 +61,8 @@ Além dos laboratórios de SOC acima, construo e uso no dia a dia aplicações p
 
 | Projeto | O que é | Link |
 |---|---|---|
-| **Jarvis Pessoal** | Painel pessoal estilo Jarvis usado no PC e no celular: holograma animado com standby, ritual de despertar com briefing falado do dia, módulos de objetivos/notas/foco e conversa por voz/texto com o assistente. | [jarvis-pessoal](https://github.com/Layse-SOC/jarvis-pessoal) |
-| **Delta Finance** | App pessoal de finanças com lançamento de gastos e receitas por voz/texto em português, categorização automática, saldo, entrou/saiu/previsto, gráfico por categoria, contas fixas e projeções do mês. | [delta-finance](https://github.com/Layse-SOC/delta-finance) |
+| **Jarvis Pessoal** | Painel pessoal estilo Jarvis usado no PC e no celular: holograma animado com standby, ritual de despertar com briefing falado do dia, módulos de objetivos/notas/foco e conversa por voz/texto com o assistente. | [layse-soc.github.io/jarvis-pessoal](https://layse-soc.github.io/jarvis-pessoal/) · [repositório](https://github.com/Layse-SOC/jarvis-pessoal) |
+| **Delta Finance** | App pessoal de finanças com lançamento de gastos e receitas por voz/texto em português, categorização automática, saldo, entrou/saiu/previsto, gráfico por categoria, contas fixas e projeções do mês. | [layse-soc.github.io/delta-finance](https://layse-soc.github.io/delta-finance/) · [repositório](https://github.com/Layse-SOC/delta-finance) |
 
 **O que aprendi / relação com segurança de IA:** construindo e usando essas aplicações, aprendi na prática como funciona uma aplicação com IA generativa de ponta a ponta (voz → texto → IA → ação), desenhei prompts e fluxos de conversa, testei limites e respostas do assistente diante de pedidos inesperados ou ambíguos e considerei a privacidade dos dados pessoais no desenho dos apps. É experiência de projeto pessoal e estudo — não testes adversariais profissionais nem trabalho na área —, e é essa mentalidade de testar como a IA se comporta que levo para os meus estudos em segurança de IA.
 
