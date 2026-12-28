@@ -39,6 +39,9 @@ Trabalhei como **Advisor L1 na Concentrix**, onde desenvolvi escuta ativa, regis
 | Microsoft Applied Skills: Administrar Active Directory Domain Services | Microsoft | Obtida em 27/12/2026 | ID `1C5AF4EB6DA1F1AC` |
 | Analista SOC na Era da IA — Fundamentos | IBSEC | Concluída em 24/12/2026 | Código `IC-SOC-373` · válida até 24/12/2029 · [Verificar](https://certs.ibsec.com.br/?cert_hash=6d8aef86c22b492a) |
 
+| FortiGate | Fortinet | Certificada | — |
+| Linux | — | Certificada | — |
+
 ---
 
 ## Laboratórios em destaque
