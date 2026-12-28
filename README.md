@@ -16,7 +16,7 @@
 
 Sou tecnóloga em **Análise e Desenvolvimento de Sistemas pela UNINASSAU (2023)** e pós-graduanda em **Cibersegurança pela Faculdade Focus** (em andamento). Estou em transição para a área de segurança defensiva, construindo minha base em SOC com estudos práticos, laboratórios documentados e credenciais verificáveis.
 
-Atualmente trabalho como **Advisor L1 na Concentrix**, onde desenvolvo escuta ativa, registro organizado de atendimentos e comunicação clara sob pressão — habilidades que levo comigo para a rotina de um SOC.
+Trabalhei como **Advisor L1 na Concentrix**, onde desenvolvi escuta ativa, registro organizado de atendimentos e comunicação clara sob pressão — habilidades que levo comigo para a rotina de um SOC.
 
 > **Transparência:** ainda não tenho experiência profissional em SOC, nem certificações como Security+, SAL1 ou SAL2. Inglês básico. Tudo o que está aqui é estudo, prática em laboratório e o que já concluí — nada além disso.
 
